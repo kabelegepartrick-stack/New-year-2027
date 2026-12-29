@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027 - Amina</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:22px;display:flex;align-items:center;justify-content:center;
+background:radial-gradient(circle at top,#54213f,#130d22 78%);font-family:Georgia,serif;color:#fff}
+.stars{position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:43px 43px}
+.wrap{width:100%;max-width:440px;text-align:center;position:relative;z-index:1}
+h1{font-size:26px;letter-spacing:2px;color:#ffdda0;text-shadow:0 0 15px #e98aa9}
+.sub{color:#f1c7dc;font-style:italic;margin:12px 0 30px}
+.envelope{height:205px;max-width:330px;margin:auto;position:relative;background:#9e3c68;border-radius:9px;cursor:pointer;box-shadow:0 16px 38px #0008}
+.envelope:before{content:"";position:absolute;inset:0;background:#d8799e;clip-path:polygon(0 0,50% 57%,100% 0);transform-origin:top;transition:transform .9s;z-index:3}
+.envelope.open:before{transform:rotateX(180deg)}
+.envelope:after{content:"";position:absolute;inset:0;background:#762747;clip-path:polygon(0 100%,50% 45%,100% 100%);z-index:2}
+.seal{position:absolute;z-index:4;left:50%;top:43%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#ffe8ae,#d69a47);color:#87284f;font-size:29px}
+#hint{font-size:14px;color:#ffd9e8;margin:18px 0}
+.letter{display:none;position:relative;overflow:hidden;margin-top:22px;padding:28px 22px;border-radius:17px;text-align:left;line-height:1.85;color:#563249;background:linear-gradient(145deg,#fffaf2,#f5dce8);border:2px solid #e6abc3;box-shadow:0 12px 40px #0008;animation:show 1.2s ease}
+.letter.show{display:block}
+.content{position:relative;z-index:2}
+.hearts{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.heart{position:absolute;color:#d94f89;opacity:.16;font-size:28px;animation:float 9s linear infinite}
+.heart:nth-child(1){left:8%;animation-delay:0s}.heart:nth-child(2){left:78%;animation-delay:2s}.heart:nth-child(3){left:43%;animation-delay:4s}.heart:nth-child(4){left:90%;animation-delay:1s}.heart:nth-child(5){left:23%;animation-delay:5s}
+.watermark{position:absolute;top:46%;left:-80%;width:260%;white-space:nowrap;font-size:57px;font-weight:bold;font-style:italic;color:#c64d83;opacity:.13;animation:slide 14s linear infinite;pointer-events:none;z-index:1}
+.letter h2{text-align:center;color:#a12e61;font-size:23px}
+.divider{text-align:center;color:#c44c7c;letter-spacing:5px;margin:13px 0}
+.message{font-size:15px}
+.special{background:#ffffffa8;border-left:4px solid #d45a8b;border-radius:9px;padding:13px;margin:17px 0;font-style:italic}
+.apology{text-align:center;color:#9f2f60;font-weight:bold}
+.love{text-align:center;color:#a72f65;font-size:24px;font-style:italic;margin-top:22px}
+.footer{text-align:center;font-size:12px;color:#a85c7c;margin-top:18px}
+.music{margin:18px 0 0;padding:11px 20px;border:1px solid #ffd8e7;border-radius:25px;background:#9b3864;color:white;font-size:14px}
+@keyframes show{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{from{transform:translateY(340px) rotate(0)}to{transform:translateY(-390px) rotate(360deg)}}
+@keyframes slide{from{transform:translateX(-15%)}to{transform:translateX(55%)}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<main class="wrap">
+<h1>HAPPY NEW YEAR 2027 ✨</h1>
+<p class="sub">A new year, a new chapter, a new beginning ❣️</p>
+<div class="envelope" id="envelope" role="button" aria-label="Fungua barua" onclick="openLetter()"><div class="seal">❣</div></div>
+<p id="hint">💌 Fungua bahasha kusoma ujumbe na kusikiliza piano</p>
+<section class="letter" id="letter">
+<div class="hearts"><span class="heart">♥</span><span class="heart">❣</span><span class="heart">♥</span><span class="heart">♡</span><span class="heart">♥</span></div>
+<div class="watermark">Amina ♥ Amina ♥ Amina</div>
+<div class="content">
+<div class="divider">✨ ❣ 🌹 ❣ ✨</div>
+<h2>Happy New Year Amina ❤️</h2>
+<div class="divider">━━━━━━ ♥ ━━━━━━</div>
+<p class="message">Hey, it's a New Year 2027! Tumevuka. ❤️<br><br>
+I'm sure ukiona text yangu unakasilika, lakini now ni mwaka mpya.<br><br>
+Sahau yote ya mwaka jana, fikilia for your own benefit. Ondoa kinyongo kisichokuwa hata na faida.</p>
+<div class="divider">❣ ❣ ❣</div>
+<div class="special">💘 Now me mwenyewe moyo wenye majeraha, now nimejifunza vitu vingi.<br><br>
+“Ukiambiwa chagua kitu kizuri, chagua kilicho kizuri ulichokiona na usisubiri kupata vizuri ukakiacha kile kizuri cha mara ya kwanza nacho kichukuliwe na mtu mwingine.”</div>
+<p class="apology">I'm sorry for everything. ❤️</p>
+<p class="message">Now naomba nafasi nyingine kwamba nimekiri nimekosea na nahitaji nafasi nyingine.</p>
+<div class="divider">✨ 🌹 ✨</div>
+<div class="love">I love you Amina ❣️</div>
+<div class="divider">❤️ 💌 ❤️</div>
+<p class="footer">May 2027 bring peace, happiness and beautiful new beginnings.</p>
+</div>
+</section>
+<button class="music" id="musicButton" onclick="toggleMusic()">♫ Play Romantic Piano</button>
+</main>
+
+<script>
+let opened = false;
+
+const music = new Audio("song.mp3");
+music.loop = true;
+
+function startMusic() {
+    music.play();
+    document.getElementById("musicButton").textContent = "♫ Pause Music";
+}
+
+function toggleMusic() {
+    if (music.paused) {
+        startMusic();
+    } else {
+        music.pause();
+        document.getElementById("musicButton").textContent = "♫ Play Music";
+    }
+}
+
+function openLetter() {
+    if (opened) return;
+    opened = true;
+
+    document.getElementById("envelope").classList.add("open");
+    document.getElementById("hint").textContent = "❤️ Ujumbe maalum kwa ajili yako ❤️";
+
+    setTimeout(() => {
+        document.getElementById("letter").classList.add("show");
+    }, 700);
+
+    startMusic();
+}
+</script>
+</body>
+</html>
+
